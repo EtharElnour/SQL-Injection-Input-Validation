@@ -1,0 +1,42 @@
+[
+{
+  "model": "accounts.part",
+  "pk": 1,
+  "fields": {
+    "name": "Engine Oil 5W-30",
+    "price": 79000
+  }
+},
+{
+  "model": "accounts.part",
+  "pk": 2,
+  "fields": {
+    "name": "Oil Filter",
+    "price": 25000
+  }
+},
+{
+  "model": "accounts.part",
+  "pk": 3,
+  "fields": {
+    "name": "Brake Pads",
+    "price": 120000
+  }
+},
+{
+  "model": "accounts.part",
+  "pk": 4,
+  "fields": {
+    "name": "Spark Plug",
+    "price": 35000
+  }
+},
+{
+  "model": "accounts.part",
+  "pk": 5,
+  "fields": {
+    "name": "Air Filter",
+    "price": 45000
+  }
+}
+]
